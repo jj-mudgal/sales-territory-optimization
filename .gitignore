@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Jupyter
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Power BI
+*.pbix.bak
+
+# Data / outputs (keep sample data, ignore generated/large exports)
+outputs/*.html
+outputs/*.png
+*.log
+
+# Environment / secrets
+.env
+*.env.local
+
+# Editor
+.vscode/
+.idea/
