@@ -14,7 +14,7 @@
 
 Sales organizations frequently struggle with **imbalanced territories** — some reps are overloaded with high-potential accounts, others are under-utilized. This project builds an algorithmic pipeline that redesigns territories to balance **workload** and **revenue potential** across the sales force, while keeping territories geographically coherent.
 
-This mirrors the core problem sales-force-effectiveness consulting firms (e.g. ZS Associates) solve for pharma, healthcare, and FMCG clients — scoped here into a clean, reproducible portfolio project.
+This mirrors the core problem sales-force-effectiveness consulting firms solve for pharma, healthcare, and FMCG clients — scoped here into a clean, reproducible portfolio project.
 
 ---
 
