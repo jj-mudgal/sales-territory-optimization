@@ -1,0 +1,17 @@
+territory_id,territory_name,rep_id,created_date
+1,North Metro,4,2023-05-30
+2,North Rural,14,2025-09-29
+3,West Coast,16,2023-09-11
+4,West Industrial Belt,15,2022-10-27
+5,South Tech Corridor,8,2022-09-27
+6,South Coastal,14,2024-02-26
+7,East Metro,8,2022-10-23
+8,East Emerging,16,2024-04-05
+9,Central Hub,13,2025-09-02
+10,NCR Core,18,2023-06-05
+11,NCR Expansion,15,2022-08-13
+12,Deccan Plateau,13,2026-02-12
+13,Gujarat Corridor,9,2023-12-03
+14,Punjab Belt,15,2022-01-14
+15,Kerala Backwaters,13,2021-11-03
+16,MP Central,1,2022-02-14
