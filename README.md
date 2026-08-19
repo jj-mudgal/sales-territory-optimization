@@ -20,9 +20,10 @@ This mirrors the core problem sales-force-effectiveness consulting firms (e.g. Z
 
 ## ✮⋆˙ Key Features
 
+- SQL-based data layer for account, rep, and sales data storage and querying
 - Geographic clustering of accounts using K-Means
 - Constrained optimization (linear programming) to balance workload and potential per rep
-- Interactive Power BI dashboard for stakeholders to explore territory performance
+- Interactive Power BI dashboard connected directly to SQL for stakeholders to explore territory performance
 - Map-based visualization of before/after territory assignments
 - Quantified improvement in workload and potential variance post-optimization
 
@@ -32,17 +33,20 @@ This mirrors the core problem sales-force-effectiveness consulting firms (e.g. Z
 
 | Step | Technique | Purpose |
 |------|-----------|---------|
-| 1. Data Prep | pandas, numpy | Clean account-level data (location, potential, workload) |
-| 2. Clustering | K-Means | Form initial geographic territory clusters |
-| 3. Optimization | PuLP / scipy.optimize | Rebalance clusters under workload and potential constraints |
-| 4. Visualization | Plotly / Folium + Power BI | Map territories and surface performance insights |
+| 1. Data Modeling | SQL (schema design) | Structure accounts, reps, sales, and territory tables in a relational database |
+| 2. Data Extraction | SQL (joins, CTEs, window functions) | Aggregate revenue potential, workload, and visit frequency per account |
+| 3. Clustering | Python, K-Means | Form initial geographic territory clusters |
+| 4. Optimization | PuLP / scipy.optimize | Rebalance clusters under workload and potential constraints |
+| 5. Load Back | SQL (UPDATE/INSERT) | Write optimized territory assignments back into the database |
+| 6. Visualization | Plotly / Folium + Power BI (SQL-connected) | Map territories and surface performance insights |
 
 ---
 
 ## ✮⋆˙ Tech Stack
 
+**Database & Querying:** SQL (PostgreSQL / SQL Server), CTEs, window functions, joins, stored procedures
 **Languages & Libraries:** Python, pandas, numpy, scikit-learn, PuLP/scipy.optimize, Plotly, Folium
-**BI & Visualization:** Power BI
+**BI & Visualization:** Power BI (SQL-connected live queries)
 **Environment:** Jupyter Notebook
 
 ---
@@ -51,6 +55,11 @@ This mirrors the core problem sales-force-effectiveness consulting firms (e.g. Z
 
 ```
 sales-territory-optimization/
+├── sql/
+│   ├── schema.sql
+│   ├── account_aggregation.sql
+│   ├── workload_potential_summary.sql
+│   └── update_territory_assignments.sql
 ├── data/
 │   └── accounts.csv
 ├── notebooks/
@@ -90,10 +99,14 @@ sales-territory-optimization/
 git clone https://github.com/<your-username>/sales-territory-optimization.git
 cd sales-territory-optimization
 pip install -r requirements.txt
+
+# set up the database schema and load sample data
+psql -U <user> -d <database> -f sql/schema.sql
+
 jupyter notebook notebooks/01_eda.ipynb
 ```
 
-Open `dashboard/territory_dashboard.pbix` in Power BI Desktop to explore the interactive dashboard.
+Open `dashboard/territory_dashboard.pbix` in Power BI Desktop and connect it to your SQL database to explore the interactive dashboard.
 
 ---
 
@@ -109,9 +122,3 @@ Open `dashboard/territory_dashboard.pbix` in Power BI Desktop to explore the int
 ## ✮⋆˙ License
 
 This project is licensed under the [MIT License](LICENSE).
-
----
-
-## ✮⋆˙ Relevance
-
-Built as a portfolio project demonstrating skills directly applicable to **sales force effectiveness, business analytics, and data-driven decision-making** roles — the exact problem space tackled by consulting firms like ZS Associates.
