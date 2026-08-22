@@ -1,0 +1,321 @@
+account_id,account_name,industry,city,state,latitude,longitude,account_tier,potential_score_inr,workload_weight,employee_count,visit_frequency_per_month,contract_status,onboarded_date,last_order_date,current_rep_id,current_territory_id,account_manager_notes,cluster,territory_id
+1,Dutta Textiles Traders,Textiles,Hyderabad,Telangana,17.357425,78.448857,Platinum,207213.86,24.41,3399,4,Active,2025-04-25,2026-08-15,5,3,Recently escalated support ticket,9,10
+2,Sami Education Enterprises,Education,Noida,Uttar Pradesh,28.525497,77.254054,Bronze,51255.91,26.87,1784,1,Renewal Due,2024-02-27,2026-08-03,4,14,Key decision maker responsive,10,11
+3,Rajan Retail Corporation,Retail,Hyderabad,Telangana,17.352738,78.578698,Gold,104504.81,31.44,2281,1,Active,2022-11-20,2026-07-31,1,1,"Price sensitive, competitor active",9,10
+4,Sidhu IT Traders,IT Services,Vadodara,Gujarat,22.254125,73.110921,Silver,129272.91,26.57,36,2,Active,2023-10-05,2026-08-06,12,14,Strong growth trajectory,2,3
+5,Apte Pharmaceuticals Pvt Ltd,Pharmaceuticals,Noida,Uttar Pradesh,28.463816,77.313543,Bronze,14318.8,22.89,102,8,Active,2024-08-27,2026-06-30,11,8,"Price sensitive, competitor active",10,11
+6,Contractor IT Solutions,IT Services,Bangalore,Karnataka,12.924002,77.64223,Silver,17583.36,21.33,1669,4,Active,2024-08-30,2026-08-15,9,1,Expansion opportunity flagged,12,13
+7,Yadav Agriculture Distributors,Agriculture & Allied,Hyderabad,Telangana,17.542223,78.356208,Gold,127248.31,22.23,6,8,Renewal Due,2025-01-26,2026-08-01,3,3,Strong growth trajectory,9,10
+8,Oak Pharmaceuticals Traders,Pharmaceuticals,Noida,Uttar Pradesh,28.663777,77.356623,Bronze,35569.13,32.02,142,2,Renewal Due,2021-04-16,2026-07-03,9,4,Strong growth trajectory,10,11
+9,Saran Textiles Traders,Textiles,Delhi,Delhi,28.701902,76.986876,Bronze,34885.46,32.41,287,8,Active,2021-07-25,2026-05-05,2,5,"Stable relationship, low-touch",10,11
+10,Aggarwal Real Enterprises,Real Estate,Nagpur,Maharashtra,21.143106,78.978487,Silver,39979.13,25.84,45,2,New,2026-04-10,2026-03-23,1,4,Expansion opportunity flagged,4,5
+11,Lall Logistics Ltd,Logistics,Delhi,Delhi,28.638192,76.983517,Bronze,30959.55,31.66,3309,2,New,2026-05-19,2026-06-20,1,9,Strong growth trajectory,10,11
+12,Gokhale BFSI Enterprises,BFSI,Surat,Gujarat,21.189215,72.757844,Gold,40933.06,25.9,114,4,New,2023-08-20,2026-08-01,2,2,"Stable relationship, low-touch",13,14
+13,Cherian Real Solutions,Real Estate,Coimbatore,Tamil Nadu,11.004415,76.971152,Silver,27934.75,28.78,304,1,Active,2025-10-12,2026-07-16,15,3,Recently escalated support ticket,5,6
+14,Misra BFSI Enterprises,BFSI,Vadodara,Gujarat,22.174988,73.350233,Bronze,14286.72,16.54,27,1,New,2025-08-10,2026-07-24,16,9,Recently escalated support ticket,2,3
+15,Tripathi Manufacturing Solutions,Manufacturing,Delhi,Delhi,28.867852,77.188143,Bronze,21464.5,21.58,33,1,Active,2024-03-25,2026-02-26,5,12,Key decision maker responsive,10,11
+16,Dua Education & Sons,Education,Surat,Gujarat,21.280689,72.77577,Silver,105152.77,32.11,23,2,Renewal Due,2022-11-04,2026-07-07,16,7,,13,14
+17,Edwin Agriculture Pvt Ltd,Agriculture & Allied,Vadodara,Gujarat,22.334371,73.140941,Silver,64176.15,26.21,14,1,Active,2023-10-27,2026-08-18,18,3,Expansion opportunity flagged,2,3
+18,Wali Education Industries,Education,Chennai,Tamil Nadu,13.041443,80.336081,Gold,237726.26,28.12,40,1,Active,2026-01-23,2026-06-18,3,1,Strong growth trajectory,1,2
+19,Naik Textiles Corporation,Textiles,Mumbai,Maharashtra,19.029927,72.977209,Bronze,17115.55,27.94,79,2,Active,2023-07-09,2026-08-04,17,4,Key decision maker responsive,6,7
+20,Choudhury Agriculture Group,Agriculture & Allied,Kolkata,West Bengal,22.697572,88.311666,Silver,20672.85,32.26,3936,4,Active,2026-02-15,2026-04-21,7,14,"Stable relationship, low-touch",3,4
+21,Mohanty Consumer Industries,Consumer Electronics,Pune,Maharashtra,18.605733,73.87323,Bronze,36328.25,26.88,3293,4,Active,2022-01-17,2026-08-16,8,16,Awaiting renewal decision,15,16
+22,Khosla Real Group,Real Estate,Vadodara,Gujarat,22.212407,73.32797,Silver,35674.89,32.31,3902,2,Active,2025-10-28,2026-07-27,8,13,Awaiting renewal decision,2,3
+23,Brar Education Distributors,Education,Hyderabad,Telangana,17.473576,78.516713,Silver,64308.82,24.32,2152,4,Active,2021-02-19,2026-01-08,5,4,"Stable relationship, low-touch",9,10
+24,Sunder Pharmaceuticals Pvt Ltd,Pharmaceuticals,Vadodara,Gujarat,22.154356,73.061038,Silver,71930.71,26.86,36,1,Active,2025-06-16,2026-07-22,18,12,Key decision maker responsive,2,3
+25,Walia Pharmaceuticals Distributors,Pharmaceuticals,Kolkata,West Bengal,22.486182,88.347067,Silver,59640.72,29.68,10,2,Active,2025-02-27,2026-04-20,18,11,Key decision maker responsive,3,4
+26,Dave Pharmaceuticals & Sons,Pharmaceuticals,Delhi,Delhi,28.804037,77.095433,Bronze,42420.74,23.68,45,1,Active,2024-07-13,2026-06-28,5,15,Strong growth trajectory,10,11
+27,Gandhi Manufacturing Ltd,Manufacturing,Noida,Uttar Pradesh,28.555455,77.487835,Bronze,15884.91,17.02,17,4,Active,2022-03-13,2026-08-05,7,10,"Stable relationship, low-touch",10,11
+28,Sampath IT & Sons,IT Services,Noida,Uttar Pradesh,28.542759,77.517785,Gold,98638.78,32.07,134,4,New,2026-05-02,2026-07-07,2,6,Recently escalated support ticket,10,11
+29,Zacharia Healthcare Group,Healthcare,Bhopal,Madhya Pradesh,23.221108,77.390091,Silver,71659.74,25.71,21,2,Active,2025-02-05,2026-07-23,2,6,"Stable relationship, low-touch",11,12
+30,Iyer Consumer Enterprises,Consumer Electronics,Chandigarh,Punjab,30.628587,76.808074,Silver,156446.93,23.12,8,4,Active,2024-11-05,2026-07-01,18,13,"Price sensitive, competitor active",0,1
+31,Rastogi BFSI Solutions,BFSI,Coimbatore,Tamil Nadu,11.132645,76.90003,Gold,68279.14,21.9,2596,2,Active,2026-07-08,2026-05-18,16,13,Key decision maker responsive,5,6
+32,Prakash Real Group,Real Estate,Mumbai,Maharashtra,19.186232,72.967073,Gold,60014.92,16.6,179,1,Active,2023-03-22,2026-06-24,15,7,"Stable relationship, low-touch",6,7
+33,Varughese IT Enterprises,IT Services,Nagpur,Maharashtra,20.97677,79.220397,Silver,49622.2,23.51,21,4,Active,2023-04-20,2026-06-29,3,9,"Stable relationship, low-touch",4,5
+34,Kota Textiles Traders,Textiles,Nagpur,Maharashtra,21.176112,79.173456,Silver,29917.69,21.88,2275,8,Renewal Due,2021-12-16,2026-08-07,6,6,"Price sensitive, competitor active",4,5
+35,Nigam Education Traders,Education,Mumbai,Maharashtra,19.202294,72.72934,Bronze,20884.48,20.58,767,4,At Risk,2020-10-02,2026-08-06,6,3,Awaiting renewal decision,6,7
+36,Karpe FMCG & Sons,FMCG,Gurgaon,Haryana,28.479935,77.052381,Gold,39837.23,17.85,139,2,Active,2024-02-10,2026-07-21,11,3,Key decision maker responsive,10,11
+37,Amble BFSI Industries,BFSI,Bhopal,Madhya Pradesh,23.243436,77.430097,Silver,25036.48,27.27,2338,1,New,2021-01-18,2026-06-01,12,2,Key decision maker responsive,11,12
+38,Bhargava FMCG Pvt Ltd,FMCG,Jaipur,Rajasthan,27.070203,75.672544,Bronze,42766.95,26.21,18,1,Active,2021-12-25,2026-07-05,4,9,Awaiting renewal decision,14,15
+39,Balay Education Enterprises,Education,Bhopal,Madhya Pradesh,23.373876,77.390689,Silver,3260.34,26.61,3987,2,Active,2025-09-18,2026-08-01,8,10,Key decision maker responsive,11,12
+40,Bobal Education Corporation,Education,Nagpur,Maharashtra,21.282106,79.086553,Silver,76258.28,29.12,4912,4,Active,2023-09-03,2026-07-16,15,4,"Stable relationship, low-touch",4,5
+41,Mallick Manufacturing Group,Manufacturing,Vadodara,Gujarat,22.270223,73.288226,Bronze,35906.47,30.3,2416,8,Active,2024-08-02,2026-08-08,15,10,,2,3
+42,Kala Healthcare Distributors,Healthcare,Lucknow,Uttar Pradesh,26.994967,80.816282,Gold,114477.35,33.23,4176,1,Active,2023-10-27,2026-07-09,14,8,Awaiting renewal decision,8,9
+43,Solanki Manufacturing Ltd,Manufacturing,Jaipur,Rajasthan,26.894702,75.648066,Bronze,20993.48,28.29,13,1,Active,2022-01-25,2026-07-28,11,6,Expansion opportunity flagged,14,15
+44,Solanki Consumer Enterprises,Consumer Electronics,Bhopal,Madhya Pradesh,23.253001,77.563244,Gold,26303.69,25.43,112,4,Active,2025-05-29,2026-03-26,17,4,Expansion opportunity flagged,11,12
+45,Gupta Real Corporation,Real Estate,Chennai,Tamil Nadu,13.08349,80.305039,Silver,25791.55,28.8,3795,1,At Risk,2021-03-09,2026-07-23,2,6,"Stable relationship, low-touch",1,2
+46,Sankar Retail Pvt Ltd,Retail,Bhopal,Madhya Pradesh,23.258824,77.508128,Silver,43645.81,24.5,4364,8,At Risk,2022-09-22,2026-05-21,8,1,"Stable relationship, low-touch",11,12
+47,Roy Real Traders,Real Estate,Noida,Uttar Pradesh,28.438687,77.452881,Gold,49018.1,27.4,84,2,At Risk,2023-05-24,2026-03-25,5,6,"Price sensitive, competitor active",10,11
+48,Bhagat Pharmaceuticals Corporation,Pharmaceuticals,Surat,Gujarat,21.021493,72.879067,Bronze,47815.79,29.23,1709,2,Active,2024-08-12,2026-07-06,6,16,"Stable relationship, low-touch",13,14
+49,Chaudhari BFSI Solutions,BFSI,Gurgaon,Haryana,28.589484,76.925624,Bronze,22716.6,20.15,4253,2,Renewal Due,2020-12-26,2026-06-26,7,9,Key decision maker responsive,10,11
+50,Nori Real Industries,Real Estate,Jaipur,Rajasthan,26.884213,75.654919,Gold,85030.35,22.52,4983,1,Active,2025-05-14,2026-08-06,6,11,Recently escalated support ticket,14,15
+51,Chopra BFSI Pvt Ltd,BFSI,Lucknow,Uttar Pradesh,26.894615,80.944139,Silver,52733.52,16.09,47,2,Active,2022-02-06,2026-07-28,8,11,Expansion opportunity flagged,8,9
+52,Gupta IT Industries,IT Services,Kochi,Kerala,10.010952,76.307046,Silver,7540.95,21.58,4760,1,At Risk,2023-10-20,2026-08-14,9,8,Strong growth trajectory,5,6
+53,Dey FMCG Enterprises,FMCG,Jaipur,Rajasthan,26.947783,75.772785,Platinum,256555.23,26.04,3963,4,At Risk,2023-02-15,2026-07-02,16,6,,14,15
+54,Mallick BFSI Distributors,BFSI,Bhopal,Madhya Pradesh,23.256093,77.312235,Bronze,34809.47,25.36,1821,8,Active,2023-05-14,2026-05-22,7,3,Expansion opportunity flagged,11,12
+55,Borra Textiles Enterprises,Textiles,Ahmedabad,Gujarat,23.074537,72.62546,Silver,78482.49,26.09,338,4,Active,2023-04-02,2026-07-02,13,2,"Stable relationship, low-touch",2,3
+56,Chaudhari Automotive Enterprises,Automotive,Chandigarh,Punjab,30.775011,76.683265,Bronze,32625.12,24.9,33,1,Active,2020-12-05,2026-07-11,12,15,Expansion opportunity flagged,0,1
+57,Zachariah Pharmaceuticals Enterprises,Pharmaceuticals,Hyderabad,Telangana,17.393107,78.570318,Silver,68255.61,24.23,2932,2,Renewal Due,2025-07-29,2026-08-08,5,13,"Price sensitive, competitor active",9,10
+58,Chander Textiles Industries,Textiles,Bangalore,Karnataka,13.145239,77.732912,Gold,83296.39,28.36,14,1,Active,2026-02-09,2026-06-12,6,5,Key decision maker responsive,12,13
+59,Khalsa Retail Ltd,Retail,Nagpur,Maharashtra,21.043677,79.094774,Silver,43612.73,18.39,7,1,Active,2021-08-12,2026-07-10,14,5,Key decision maker responsive,4,5
+60,Sunder Real Distributors,Real Estate,Kolkata,West Bengal,22.533421,88.282165,Platinum,190664.54,27.08,87,2,New,2023-06-24,2026-08-14,5,13,Awaiting renewal decision,3,4
+61,Rattan FMCG Ltd,FMCG,Chennai,Tamil Nadu,13.220546,80.276488,Silver,58624.38,33.83,28,1,Active,2025-12-20,2026-08-01,13,9,,1,2
+62,Gala Automotive & Sons,Automotive,Mumbai,Maharashtra,19.1187,72.968678,Bronze,17793.25,24.2,131,4,Active,2022-11-14,2026-08-19,13,14,Expansion opportunity flagged,6,7
+63,Ramakrishnan Agriculture Traders,Agriculture & Allied,Kolkata,West Bengal,22.620053,88.277429,Bronze,14924.17,20.62,1735,8,Active,2022-03-14,2026-04-17,4,2,,3,4
+64,Sha IT Pvt Ltd,IT Services,Kochi,Kerala,10.028754,76.342386,Platinum,447214.13,26.46,188,2,At Risk,2022-04-26,2026-08-06,2,14,"Stable relationship, low-touch",5,6
+65,Sur Automotive Corporation,Automotive,Mumbai,Maharashtra,19.049425,72.860199,Bronze,35141.85,22.86,15,8,Active,2021-07-18,2026-06-21,15,16,Awaiting renewal decision,6,7
+66,Minhas FMCG Pvt Ltd,FMCG,Vadodara,Gujarat,22.270334,73.099917,Silver,75005.47,29.65,2109,2,Active,2021-12-01,2026-08-12,17,13,Strong growth trajectory,2,3
+67,Bhardwaj Automotive Enterprises,Automotive,Nagpur,Maharashtra,21.12913,79.099128,Bronze,28732.17,23.45,2553,1,Renewal Due,2024-01-21,2026-07-25,6,16,"Stable relationship, low-touch",4,5
+68,Bhat Real Pvt Ltd,Real Estate,Gurgaon,Haryana,28.566621,76.95833,Platinum,118086.91,24.27,36,8,New,2025-01-20,2026-06-23,9,1,Key decision maker responsive,10,11
+69,Bhandari IT Group,IT Services,Indore,Madhya Pradesh,22.590898,75.8573,Silver,42192.8,22.05,1217,1,Active,2020-12-04,2026-06-28,18,15,"Price sensitive, competitor active",7,8
+70,Sood FMCG Solutions,FMCG,Lucknow,Uttar Pradesh,26.704344,80.995315,Silver,101439.15,32.84,227,2,Active,2023-08-09,2026-07-02,16,4,Recently escalated support ticket,8,9
+71,Wali Education Industries,Education,Noida,Uttar Pradesh,28.370171,77.27004,Platinum,79964.3,24.39,40,4,Renewal Due,2021-07-24,2026-07-19,18,6,Strong growth trajectory,10,11
+72,Trivedi FMCG Ltd,FMCG,Pune,Maharashtra,18.69908,74.027626,Silver,29335.11,18.87,262,4,Active,2021-02-07,2026-07-31,12,14,,15,16
+73,Grewal Retail Ltd,Retail,Bhopal,Madhya Pradesh,23.392031,77.440923,Bronze,40632.84,24.95,292,8,Active,2021-01-13,2026-07-07,8,5,Strong growth trajectory,11,12
+74,Bir Education Corporation,Education,Noida,Uttar Pradesh,28.63486,77.356912,Silver,47516.68,16.09,45,2,Active,2024-08-16,2026-07-30,2,7,"Price sensitive, competitor active",10,11
+75,Keer Pharmaceuticals Traders,Pharmaceuticals,Gurgaon,Haryana,28.588375,76.849851,Silver,11429.35,20.61,18,1,At Risk,2023-01-07,2026-07-25,8,11,,10,11
+76,Koshy Manufacturing & Sons,Manufacturing,Vadodara,Gujarat,22.263769,73.219194,Bronze,14016.18,30.35,163,1,Active,2024-01-21,2026-08-17,1,7,"Price sensitive, competitor active",2,3
+77,Baral Pharmaceuticals Enterprises,Pharmaceuticals,Pune,Maharashtra,18.676595,73.790516,Platinum,148578.51,29.25,227,1,Active,2024-04-17,2026-08-03,16,2,"Price sensitive, competitor active",15,16
+78,Saini Textiles Solutions,Textiles,Chennai,Tamil Nadu,13.251868,80.124504,Bronze,29360.48,20.85,14,4,New,2024-07-08,2026-06-15,8,9,Strong growth trajectory,1,2
+79,Virk Education & Sons,Education,Delhi,Delhi,28.740319,77.261215,Silver,6650.48,25.62,13,2,Renewal Due,2022-07-02,2026-05-17,6,14,,10,11
+80,Lal Logistics Corporation,Logistics,Coimbatore,Tamil Nadu,11.127625,77.050223,Silver,36051.82,25.39,8726,2,Renewal Due,2021-11-02,2026-07-13,1,1,"Stable relationship, low-touch",5,6
+81,Murthy FMCG Traders,FMCG,Noida,Uttar Pradesh,28.437317,77.237351,Silver,23230.6,33.11,6,4,Active,2022-01-15,2026-08-12,16,5,"Price sensitive, competitor active",10,11
+82,Randhawa IT Industries,IT Services,Mumbai,Maharashtra,19.114846,72.973058,Bronze,46551.55,25.69,1014,1,New,2021-05-27,2026-07-31,2,14,"Stable relationship, low-touch",6,7
+83,Mital Real Enterprises,Real Estate,Surat,Gujarat,21.178511,72.892335,Silver,48298.25,23.5,4745,1,New,2023-05-03,2026-06-08,7,15,Key decision maker responsive,13,14
+84,Bora Retail Group,Retail,Ahmedabad,Gujarat,22.909182,72.721791,Gold,51651.38,30.14,168,2,At Risk,2020-09-07,2026-07-04,10,8,Strong growth trajectory,2,3
+85,Chaudhry Healthcare Traders,Healthcare,Kochi,Kerala,9.836473,76.368289,Bronze,60691.7,22.51,4976,1,New,2021-01-23,2026-07-22,17,6,Key decision maker responsive,5,6
+86,Kala Consumer Ltd,Consumer Electronics,Nagpur,Maharashtra,21.048689,78.982427,Gold,48095.16,26.06,4029,2,Active,2023-08-16,2026-06-22,11,7,Expansion opportunity flagged,4,5
+87,Deo BFSI Corporation,BFSI,Indore,Madhya Pradesh,22.577079,75.938462,Bronze,34619.84,19.57,2772,1,Active,2026-02-24,2026-08-16,5,12,"Price sensitive, competitor active",7,8
+88,Biswas IT Ltd,IT Services,Chennai,Tamil Nadu,13.219528,80.325016,Silver,64504.56,33.72,199,8,Active,2025-10-31,2026-06-28,16,10,Key decision maker responsive,1,2
+89,Pingle Textiles Group,Textiles,Surat,Gujarat,20.990645,72.759407,Silver,18928.78,22.6,24,4,Active,2022-04-25,2026-07-07,18,8,Strong growth trajectory,13,14
+90,Sarma Retail Industries,Retail,Delhi,Delhi,28.743155,77.104962,Platinum,107774.83,25.23,2796,4,Active,2025-07-24,2026-04-13,18,7,"Price sensitive, competitor active",10,11
+91,Mittal Retail Ltd,Retail,Jaipur,Rajasthan,26.939251,75.811267,Silver,72545.72,16.97,433,4,Active,2024-03-31,2026-08-16,3,2,"Price sensitive, competitor active",14,15
+92,Wadhwa BFSI Distributors,BFSI,Noida,Uttar Pradesh,28.480096,77.56222,Silver,5655.5,20.68,20,1,New,2020-09-03,2026-06-02,13,5,Key decision maker responsive,10,11
+93,Mistry Real Group,Real Estate,Gurgaon,Haryana,28.461699,76.930318,Silver,49271.69,22.28,260,1,Active,2026-02-21,2026-06-17,15,9,"Stable relationship, low-touch",10,11
+94,Chawla Education Enterprises,Education,Kolkata,West Bengal,22.44381,88.227599,Gold,137108.74,33.38,41,2,Active,2026-03-09,2026-07-26,5,4,Expansion opportunity flagged,3,4
+95,Desai Education Corporation,Education,Noida,Uttar Pradesh,28.487893,77.360087,Bronze,12793.65,12.66,14,1,At Risk,2022-03-12,2026-07-06,18,5,,10,11
+96,Chhabra Consumer & Sons,Consumer Electronics,Mumbai,Maharashtra,19.029707,72.793406,Bronze,19759.78,20.07,22,2,At Risk,2025-01-08,2026-05-11,9,16,Strong growth trajectory,6,7
+97,Dugal Real Pvt Ltd,Real Estate,Kolkata,West Bengal,22.732019,88.475098,Bronze,71686.15,23.7,12,1,Active,2022-03-29,2026-08-12,12,1,"Stable relationship, low-touch",3,4
+98,Kade Consumer Pvt Ltd,Consumer Electronics,Chennai,Tamil Nadu,12.917702,80.121225,Platinum,40664.63,21.22,862,2,Active,2024-11-15,2026-06-01,8,16,"Stable relationship, low-touch",1,2
+99,Jani Textiles Traders,Textiles,Nagpur,Maharashtra,20.995382,79.25663,Silver,13500.47,21.11,18,2,Active,2024-09-11,2026-03-17,4,12,"Stable relationship, low-touch",4,5
+100,Lalla Agriculture Industries,Agriculture & Allied,Gurgaon,Haryana,28.496177,77.056272,Gold,108324.16,26.03,173,1,New,2023-08-15,2026-06-30,14,1,Recently escalated support ticket,10,11
+101,Krishnamurthy Automotive Pvt Ltd,Automotive,Noida,Uttar Pradesh,28.597224,77.325092,Gold,259290.56,31.19,946,4,Active,2025-12-26,2026-07-15,11,9,,10,11
+102,Behl Retail Industries,Retail,Chandigarh,Punjab,30.612633,76.646822,Gold,163194.35,27.69,814,1,Active,2021-03-05,2026-08-15,12,15,Awaiting renewal decision,0,1
+103,Sampath Textiles Pvt Ltd,Textiles,Pune,Maharashtra,18.398026,73.842861,Bronze,15358.51,25.79,284,4,At Risk,2025-07-15,2026-07-08,2,9,Expansion opportunity flagged,15,16
+104,Basu BFSI Ltd,BFSI,Kolkata,West Bengal,22.592122,88.185783,Platinum,71030.76,28.7,2078,1,New,2020-08-25,2025-12-10,4,15,"Stable relationship, low-touch",3,4
+105,De BFSI & Sons,BFSI,Vadodara,Gujarat,22.408144,73.079395,Silver,29242.56,19.79,33,2,Active,2024-05-25,2026-07-13,2,14,Strong growth trajectory,2,3
+106,Lala IT Traders,IT Services,Coimbatore,Tamil Nadu,11.016172,76.803541,Silver,64560.67,29.76,49,2,Active,2021-08-02,2026-08-08,15,11,Strong growth trajectory,5,6
+107,Sathe Retail Solutions,Retail,Chandigarh,Punjab,30.615753,76.828919,Bronze,35485.09,28.36,99,4,Active,2023-11-23,2026-07-18,13,3,,0,1
+108,Sane Manufacturing & Sons,Manufacturing,Ahmedabad,Gujarat,23.149482,72.472595,Silver,64458.46,25.52,43,4,Active,2023-12-13,2026-08-17,14,12,Key decision maker responsive,2,3
+109,Choudhury Education Traders,Education,Vadodara,Gujarat,22.363704,73.345581,Platinum,59415.95,22.22,129,2,At Risk,2021-01-27,2026-08-05,9,13,Awaiting renewal decision,2,3
+110,Dixit Logistics & Sons,Logistics,Jaipur,Rajasthan,26.754955,75.933617,Silver,7463.56,17.95,4026,2,At Risk,2023-11-10,2026-06-11,14,9,"Stable relationship, low-touch",14,15
+111,Pingle Manufacturing Traders,Manufacturing,Bhopal,Madhya Pradesh,23.132087,77.493656,Silver,50077.68,24.95,227,1,Renewal Due,2024-01-28,2026-07-15,2,12,Strong growth trajectory,11,12
+112,Divan Healthcare Solutions,Healthcare,Kolkata,West Bengal,22.677612,88.381482,Gold,61841.7,30.46,397,4,Active,2023-03-04,2026-08-17,8,6,Strong growth trajectory,3,4
+113,Barman Pharmaceuticals Corporation,Pharmaceuticals,Ahmedabad,Gujarat,23.194602,72.677236,Bronze,53694.66,26.7,15983,4,New,2022-06-15,2026-05-19,9,8,,2,3
+114,Baral Education Enterprises,Education,Kochi,Kerala,9.76098,76.110774,Bronze,17612.45,36.37,4702,1,Active,2025-12-12,2026-08-04,9,4,"Price sensitive, competitor active",5,6
+115,Kade Education Traders,Education,Chennai,Tamil Nadu,13.189949,80.233249,Silver,134127.14,19.93,52,1,Active,2024-08-30,2026-07-09,8,5,Strong growth trajectory,1,2
+116,Chauhan IT Solutions,IT Services,Surat,Gujarat,21.044958,72.809616,Bronze,25606.61,22.1,168,2,Active,2022-09-21,2026-05-15,5,9,Key decision maker responsive,13,14
+117,Ray Education & Sons,Education,Mumbai,Maharashtra,19.154967,73.018193,Bronze,6706.62,17.82,48,2,Active,2026-05-23,2026-06-01,16,5,Key decision maker responsive,6,7
+118,Dubey Logistics Enterprises,Logistics,Delhi,Delhi,28.610455,76.97361,Silver,67313.32,31.04,157,8,Renewal Due,2026-02-08,2026-08-13,16,2,Expansion opportunity flagged,10,11
+119,Khalsa IT Distributors,IT Services,Chennai,Tamil Nadu,12.904074,80.336101,Silver,34057.44,22.41,4928,4,Active,2025-09-29,2026-06-16,4,12,"Price sensitive, competitor active",1,2
+120,Goel Healthcare Enterprises,Healthcare,Kolkata,West Bengal,22.676441,88.423295,Bronze,31801.79,32.26,42,2,Active,2025-11-04,2026-03-03,14,11,"Stable relationship, low-touch",3,4
+121,Bakshi Automotive Solutions,Automotive,Chennai,Tamil Nadu,13.169065,80.421208,Bronze,28718.54,23.44,4089,2,Renewal Due,2021-09-09,2026-07-16,15,4,Key decision maker responsive,1,2
+122,Natarajan Pharmaceuticals Distributors,Pharmaceuticals,Bangalore,Karnataka,12.834889,77.439203,Platinum,21170.01,22.74,340,8,New,2025-04-04,2026-07-01,14,6,Awaiting renewal decision,12,13
+123,Sabharwal Education Enterprises,Education,Surat,Gujarat,21.076424,72.937148,Gold,94735.81,32.2,41,8,Renewal Due,2025-05-17,2026-06-01,1,8,"Stable relationship, low-touch",13,14
+124,Kothari Education Distributors,Education,Nagpur,Maharashtra,20.995395,79.236044,Silver,30873.04,23.19,4527,2,Active,2022-03-17,2026-07-29,13,3,Recently escalated support ticket,4,5
+125,Chokshi Logistics Pvt Ltd,Logistics,Gurgaon,Haryana,28.377265,77.016843,Gold,134640.7,26.4,4678,1,New,2022-11-22,2026-08-01,17,3,"Price sensitive, competitor active",10,11
+126,Barad Pharmaceuticals Solutions,Pharmaceuticals,Noida,Uttar Pradesh,28.516589,77.381744,Bronze,13817.32,26.26,46,2,Active,2025-09-16,2026-07-07,7,7,Awaiting renewal decision,10,11
+127,Kapadia Consumer Pvt Ltd,Consumer Electronics,Chandigarh,Punjab,30.796451,76.615547,Silver,59941.23,27.2,94,4,New,2021-10-23,2026-08-19,13,15,Key decision maker responsive,0,1
+128,Sharma Retail Pvt Ltd,Retail,Nagpur,Maharashtra,21.279575,79.00061,Silver,19378.87,22.54,3749,2,New,2022-09-12,2026-07-01,9,10,Expansion opportunity flagged,4,5
+129,Kari FMCG Solutions,FMCG,Jaipur,Rajasthan,26.947929,75.788075,Gold,58789.53,24.5,215,1,Active,2021-12-12,2026-07-26,3,11,"Stable relationship, low-touch",14,15
+130,Hans Education Pvt Ltd,Education,Chandigarh,Punjab,30.697073,76.927048,Gold,172304.82,27.14,47,1,Active,2022-12-27,2026-06-10,12,2,Expansion opportunity flagged,0,1
+131,Mallick Automotive Traders,Automotive,Noida,Uttar Pradesh,28.664222,77.540989,Bronze,19026.98,22.35,32,4,Active,2025-09-28,2026-08-12,10,12,Expansion opportunity flagged,10,11
+132,Mallick Education Pvt Ltd,Education,Noida,Uttar Pradesh,28.478117,77.236816,Gold,79870.69,31.11,42,1,Active,2022-09-15,2026-08-18,3,11,Key decision maker responsive,10,11
+133,Upadhyay BFSI Enterprises,BFSI,Indore,Madhya Pradesh,22.550744,75.817375,Platinum,110515.62,33.3,41,2,Active,2022-12-29,2025-12-25,9,1,Key decision maker responsive,7,8
+134,Yadav IT Group,IT Services,Nagpur,Maharashtra,21.02037,78.919338,Bronze,89310.35,19.3,27,1,Active,2022-08-03,2026-08-01,12,5,,4,5
+135,Bala Textiles Enterprises,Textiles,Hyderabad,Telangana,17.401138,78.366187,Gold,49125.91,27.7,22,4,Active,2021-04-24,2026-06-21,8,12,Awaiting renewal decision,9,10
+136,Lal Consumer & Sons,Consumer Electronics,Pune,Maharashtra,18.535889,73.75869,Silver,25194.97,15.85,43,4,New,2021-09-07,2026-08-12,16,12,"Stable relationship, low-touch",15,16
+137,Lanka IT Pvt Ltd,IT Services,Bangalore,Karnataka,13.003543,77.549719,Silver,138280.21,22.68,228,2,Renewal Due,2020-11-08,2026-07-10,7,13,"Stable relationship, low-touch",12,13
+138,Saraf Pharmaceuticals Pvt Ltd,Pharmaceuticals,Kolkata,West Bengal,22.41401,88.18504,Gold,39159.98,20.72,296,2,Renewal Due,2022-09-04,2026-06-23,10,10,Recently escalated support ticket,3,4
+139,Murthy FMCG Traders,FMCG,Surat,Gujarat,21.285327,72.771127,Silver,36777.74,23.5,17,4,At Risk,2023-03-19,2026-07-08,8,7,"Stable relationship, low-touch",13,14
+140,Vaidya IT Enterprises,IT Services,Indore,Madhya Pradesh,22.64052,75.925166,Silver,82119.65,33.89,7130,2,Active,2021-04-24,2026-08-16,2,10,"Price sensitive, competitor active",7,8
+141,Gupta Real Traders,Real Estate,Bangalore,Karnataka,12.809681,77.440845,Gold,39626.81,21.3,3080,2,Active,2022-02-19,2026-07-04,13,5,"Price sensitive, competitor active",12,13
+142,Sarin Pharmaceuticals Corporation,Pharmaceuticals,Coimbatore,Tamil Nadu,11.070014,76.820051,Silver,145457.3,22.24,36,4,Active,2020-08-21,2026-07-17,13,11,Strong growth trajectory,5,6
+143,Yohannan Healthcare Industries,Healthcare,Bhopal,Madhya Pradesh,23.22442,77.289705,Bronze,9016.24,26.14,203,4,Active,2024-09-10,2026-05-29,9,6,"Price sensitive, competitor active",11,12
+144,Hegde Logistics Industries,Logistics,Jaipur,Rajasthan,27.030017,75.654075,Silver,48575.46,26.2,16,4,Active,2022-10-14,2026-07-28,10,15,"Price sensitive, competitor active",14,15
+145,Boase Agriculture Pvt Ltd,Agriculture & Allied,Jaipur,Rajasthan,26.972299,75.955077,Silver,29383.64,14.82,96,2,At Risk,2026-03-30,2026-08-19,7,9,"Price sensitive, competitor active",14,15
+146,Narayanan Logistics Distributors,Logistics,Pune,Maharashtra,18.636385,73.982825,Bronze,19718.07,28.4,4276,1,Renewal Due,2024-04-25,2026-03-07,12,5,Strong growth trajectory,15,16
+147,Dash FMCG Distributors,FMCG,Delhi,Delhi,28.844577,77.025967,Bronze,29854.56,20.84,214,1,Active,2024-11-20,2026-07-26,3,15,Expansion opportunity flagged,10,11
+148,Mital Consumer Distributors,Consumer Electronics,Lucknow,Uttar Pradesh,26.880947,80.769773,Bronze,21692.87,19.25,153,4,Active,2023-08-18,2026-08-16,15,14,Expansion opportunity flagged,8,9
+149,Rege Manufacturing Distributors,Manufacturing,Pune,Maharashtra,18.43601,73.683019,Bronze,41477.76,20.18,19890,4,Active,2022-07-23,2026-05-16,9,16,Awaiting renewal decision,15,16
+150,Merchant Real Solutions,Real Estate,Delhi,Delhi,28.742313,77.027312,Gold,19556.31,25.03,128,8,Active,2023-11-29,2026-07-16,18,11,,10,11
+151,Handa Automotive Ltd,Automotive,Kolkata,West Bengal,22.466393,88.445126,Bronze,22454.25,19.49,3783,1,Active,2023-02-12,2026-04-29,15,15,Strong growth trajectory,3,4
+152,Raghavan Retail Group,Retail,Bhopal,Madhya Pradesh,23.328335,77.567618,Gold,33853.33,18.02,110,1,At Risk,2024-08-20,2026-07-23,10,14,"Stable relationship, low-touch",11,12
+153,Ghosh Agriculture Pvt Ltd,Agriculture & Allied,Noida,Uttar Pradesh,28.41517,77.371395,Gold,41432.4,15.63,4975,2,Active,2024-04-09,2026-04-04,12,11,"Stable relationship, low-touch",10,11
+154,Mitra IT Industries,IT Services,Bhopal,Madhya Pradesh,23.293582,77.258909,Bronze,30338.67,26.28,155,4,Active,2023-01-12,2026-07-04,7,1,"Price sensitive, competitor active",11,12
+155,Acharya Logistics & Sons,Logistics,Bhopal,Madhya Pradesh,23.357686,77.412202,Platinum,136292.39,22.28,2803,1,Active,2022-06-05,2026-07-27,12,13,Key decision maker responsive,11,12
+156,Kade Consumer Industries,Consumer Electronics,Mumbai,Maharashtra,18.999999,72.840921,Bronze,30460.25,21.99,3996,2,Active,2023-03-04,2026-06-11,18,4,Awaiting renewal decision,6,7
+157,Nagy Retail Corporation,Retail,Delhi,Delhi,28.593073,77.253066,Silver,93234.09,27.45,3171,2,Active,2023-05-19,2026-05-29,13,12,"Stable relationship, low-touch",10,11
+158,Sathe Education Group,Education,Hyderabad,Telangana,17.509506,78.451039,Bronze,17492.26,17.91,161,1,Active,2024-08-17,2026-08-16,15,3,"Stable relationship, low-touch",9,10
+159,Vaidya Real Group,Real Estate,Noida,Uttar Pradesh,28.389719,77.508629,Silver,46959.3,21.55,27,1,Active,2023-06-06,2026-06-15,6,5,Strong growth trajectory,10,11
+160,Gara Real Group,Real Estate,Chennai,Tamil Nadu,12.984105,80.200212,Gold,99226.35,29.43,190,1,Active,2024-07-11,2026-06-24,14,9,Expansion opportunity flagged,1,2
+161,Mander Textiles Solutions,Textiles,Nagpur,Maharashtra,21.25621,79.262749,Silver,15031.99,20.92,81,4,Active,2023-09-05,2026-04-05,10,6,"Price sensitive, competitor active",4,5
+162,Nayak Consumer & Sons,Consumer Electronics,Mumbai,Maharashtra,19.237715,72.925277,Silver,47448.74,21.99,4499,4,Active,2021-03-07,2026-04-27,7,13,Awaiting renewal decision,6,7
+163,Keer Logistics Solutions,Logistics,Kochi,Kerala,9.762309,76.105982,Silver,58402.67,27.51,49,1,Active,2024-08-10,2026-07-19,4,2,Key decision maker responsive,5,6
+164,Kar BFSI Pvt Ltd,BFSI,Jaipur,Rajasthan,27.034439,75.61141,Bronze,33976.32,27.88,37,2,Renewal Due,2025-05-26,2026-05-22,13,16,Strong growth trajectory,14,15
+165,Din Consumer Ltd,Consumer Electronics,Noida,Uttar Pradesh,28.698388,77.292622,Bronze,8699.51,16.37,121,2,Active,2020-10-09,2026-05-31,18,4,Recently escalated support ticket,10,11
+166,Konda Consumer & Sons,Consumer Electronics,Delhi,Delhi,28.721689,77.026048,Silver,78300.07,31.15,37,4,Active,2026-06-14,2026-08-17,15,7,,10,11
+167,Bora Automotive Corporation,Automotive,Chandigarh,Punjab,30.83585,76.863455,Silver,19737.9,22.63,154,2,New,2023-04-29,2026-08-15,5,12,Expansion opportunity flagged,0,1
+168,Hayer Pharmaceuticals Pvt Ltd,Pharmaceuticals,Pune,Maharashtra,18.408734,73.886286,Silver,26658.3,24.01,123,2,Active,2024-11-17,2026-08-16,6,4,Expansion opportunity flagged,15,16
+169,Rajagopalan Healthcare & Sons,Healthcare,Vadodara,Gujarat,22.342856,73.225714,Platinum,36286.72,28.14,4495,2,New,2023-07-22,2026-04-10,10,5,,2,3
+170,Kohli IT Group,IT Services,Coimbatore,Tamil Nadu,11.154678,76.848748,Bronze,7520.05,21.15,13,1,Renewal Due,2021-07-02,2026-07-07,6,16,Recently escalated support ticket,5,6
+171,Ahluwalia FMCG Group,FMCG,Ahmedabad,Gujarat,22.845495,72.54749,Bronze,19525.25,17.36,13,2,Renewal Due,2025-11-29,2026-06-26,13,8,Recently escalated support ticket,2,3
+172,Chhabra Pharmaceuticals Distributors,Pharmaceuticals,Nagpur,Maharashtra,21.23174,78.913148,Platinum,95674.96,25.66,124,2,Active,2025-03-27,2026-05-14,4,11,Expansion opportunity flagged,4,5
+173,Kanda Automotive Traders,Automotive,Indore,Madhya Pradesh,22.682681,75.8626,Bronze,32308.4,23.12,47,4,New,2021-09-02,2026-05-23,18,8,Strong growth trajectory,7,8
+174,Vasa Agriculture Solutions,Agriculture & Allied,Gurgaon,Haryana,28.506389,76.936018,Silver,101109.0,28.9,2859,2,Active,2023-05-18,2026-07-10,7,13,"Stable relationship, low-touch",10,11
+175,Krish FMCG Solutions,FMCG,Mumbai,Maharashtra,18.971611,72.798874,Silver,46005.46,24.21,141,4,At Risk,2026-01-21,2026-06-28,3,4,Expansion opportunity flagged,6,7
+176,Dara BFSI Corporation,BFSI,Mumbai,Maharashtra,19.228842,72.85729,Gold,59793.49,23.83,85,1,Active,2023-05-01,2026-08-02,9,6,"Stable relationship, low-touch",6,7
+177,Shetty Manufacturing Ltd,Manufacturing,Noida,Uttar Pradesh,28.4811,77.398776,Bronze,29783.34,15.09,15696,1,Renewal Due,2024-07-30,2026-08-11,14,4,"Price sensitive, competitor active",10,11
+178,Nadig Healthcare & Sons,Healthcare,Chandigarh,Punjab,30.612802,76.600117,Bronze,8254.49,21.11,211,2,Active,2026-04-02,2026-08-17,15,14,,0,1
+179,Savant Pharmaceuticals Pvt Ltd,Pharmaceuticals,Chennai,Tamil Nadu,13.257749,80.240005,Silver,54206.5,22.15,295,1,New,2024-04-02,2026-06-27,7,16,,1,2
+180,Thaman Pharmaceuticals Enterprises,Pharmaceuticals,Kochi,Kerala,9.825451,76.228369,Gold,106782.49,25.64,4000,4,Active,2023-02-26,2026-08-19,9,8,Strong growth trajectory,5,6
+181,Sehgal IT Distributors,IT Services,Surat,Gujarat,21.063437,72.696959,Silver,38856.47,23.57,230,2,Active,2025-12-08,2026-08-05,2,16,Key decision maker responsive,13,14
+182,Soman Retail Group,Retail,Bangalore,Karnataka,12.931786,77.609634,Silver,87871.13,31.29,33,2,Active,2023-04-17,2026-06-22,8,11,Strong growth trajectory,12,13
+183,Kota BFSI Industries,BFSI,Mumbai,Maharashtra,19.063126,72.957886,Silver,27475.84,25.47,250,4,At Risk,2025-08-06,2026-06-07,17,3,Recently escalated support ticket,6,7
+184,Malhotra Logistics Solutions,Logistics,Lucknow,Uttar Pradesh,26.933911,80.827357,Bronze,51740.51,27.7,40,2,Active,2025-02-27,2026-07-22,13,11,"Price sensitive, competitor active",8,9
+185,Verma Real Industries,Real Estate,Chennai,Tamil Nadu,13.114562,80.157434,Silver,99587.03,21.23,227,2,New,2023-07-01,2026-07-25,6,9,"Price sensitive, competitor active",1,2
+186,Khare Education & Sons,Education,Bangalore,Karnataka,13.060964,77.495615,Silver,41243.13,19.03,2735,8,At Risk,2022-04-03,2026-06-14,12,1,"Stable relationship, low-touch",12,13
+187,Brahmbhatt Real & Sons,Real Estate,Delhi,Delhi,28.691136,77.017542,Bronze,30720.55,28.52,665,2,Renewal Due,2024-11-06,2026-07-25,13,6,Key decision maker responsive,10,11
+188,Keer IT Group,IT Services,Chennai,Tamil Nadu,12.992343,80.298313,Bronze,25880.53,26.7,12002,1,Active,2022-03-28,2026-07-27,17,3,Key decision maker responsive,1,2
+189,Nagarajan Agriculture & Sons,Agriculture & Allied,Coimbatore,Tamil Nadu,10.982964,76.780731,Gold,145830.28,29.89,4139,1,New,2025-11-29,2026-07-26,10,3,Recently escalated support ticket,5,6
+190,Buch Consumer Distributors,Consumer Electronics,Coimbatore,Tamil Nadu,10.996026,77.030463,Gold,171651.98,29.17,61,2,Active,2021-06-13,2026-07-23,18,11,Recently escalated support ticket,5,6
+191,Kashyap Agriculture & Sons,Agriculture & Allied,Bhopal,Madhya Pradesh,23.119523,77.565617,Platinum,15585.23,29.81,192,2,Renewal Due,2022-11-23,2026-05-30,14,2,Key decision maker responsive,11,12
+192,Dua Agriculture Traders,Agriculture & Allied,Surat,Gujarat,20.999188,72.712816,Bronze,25864.48,20.37,17,1,New,2024-10-22,2026-07-11,8,12,Expansion opportunity flagged,13,14
+193,Bhatt Education Pvt Ltd,Education,Vadodara,Gujarat,22.138628,73.153601,Silver,50930.78,28.71,3627,1,Active,2023-01-31,2026-08-09,17,15,Recently escalated support ticket,2,3
+194,Narayanan Education Group,Education,Chennai,Tamil Nadu,13.241378,80.370028,Silver,5296.43,16.43,4889,4,Active,2023-11-03,2026-08-11,18,6,,1,2
+195,Sagar Manufacturing Distributors,Manufacturing,Vadodara,Gujarat,22.285044,73.191957,Bronze,4029.91,19.09,142,1,Active,2020-12-30,2026-06-30,4,5,"Price sensitive, competitor active",2,3
+196,Salvi Textiles Traders,Textiles,Mumbai,Maharashtra,18.948892,72.821052,Gold,11132.03,22.17,241,2,Active,2022-12-07,2026-07-06,16,12,"Stable relationship, low-touch",6,7
+197,Bahri BFSI Distributors,BFSI,Kochi,Kerala,9.910229,76.441624,Bronze,9910.09,17.03,2453,1,Active,2025-09-12,2026-07-13,9,8,Expansion opportunity flagged,5,6
+198,Rai Agriculture Solutions,Agriculture & Allied,Bhopal,Madhya Pradesh,23.249412,77.46878,Bronze,37710.3,23.5,8,4,At Risk,2023-06-14,2026-07-18,13,9,"Stable relationship, low-touch",11,12
+199,Pandey Automotive Traders,Automotive,Indore,Madhya Pradesh,22.771708,75.760438,Silver,19303.32,25.37,34,2,New,2022-05-25,2026-07-09,6,8,"Stable relationship, low-touch",7,8
+200,Ramakrishnan FMCG Pvt Ltd,FMCG,Bangalore,Karnataka,12.926437,77.701784,Bronze,35170.67,25.38,26,4,At Risk,2025-09-05,2026-07-06,13,1,"Price sensitive, competitor active",12,13
+201,Saini Textiles Ltd,Textiles,Delhi,Delhi,28.723661,76.994322,Gold,81877.34,28.66,17,4,Renewal Due,2023-10-25,2026-06-16,17,14,,10,11
+202,Kannan Real & Sons,Real Estate,Bhopal,Madhya Pradesh,23.223132,77.530519,Bronze,22162.01,22.38,4960,2,Active,2023-07-09,2026-05-25,9,6,,11,12
+203,Mahajan Logistics Pvt Ltd,Logistics,Lucknow,Uttar Pradesh,26.67569,80.927854,Bronze,23663.11,26.07,152,4,Active,2023-03-17,2026-04-22,6,6,Key decision maker responsive,8,9
+204,Balakrishnan Textiles Distributors,Textiles,Pune,Maharashtra,18.610193,73.8319,Gold,15314.12,20.72,1170,2,Renewal Due,2022-12-06,2026-08-02,2,6,,15,16
+205,Ravel Pharmaceuticals Group,Pharmaceuticals,Coimbatore,Tamil Nadu,11.019079,76.901949,Bronze,36046.29,30.78,287,8,Active,2024-11-29,2026-02-12,16,2,,5,6
+206,Sibal Textiles Traders,Textiles,Lucknow,Uttar Pradesh,26.726059,80.852596,Silver,70923.59,25.68,19965,4,At Risk,2026-01-26,2026-06-17,10,3,Awaiting renewal decision,8,9
+207,Walla Pharmaceuticals Enterprises,Pharmaceuticals,Pune,Maharashtra,18.381727,74.015652,Gold,33548.52,31.75,4482,1,Active,2020-10-15,2026-06-22,3,10,Recently escalated support ticket,15,16
+208,Ramesh Education Pvt Ltd,Education,Vadodara,Gujarat,22.426342,73.044361,Gold,92582.46,27.1,29,2,Active,2024-02-18,2026-08-17,12,15,Key decision maker responsive,2,3
+209,Bala Textiles Corporation,Textiles,Bhopal,Madhya Pradesh,23.118007,77.546887,Silver,96959.01,18.47,15,1,Active,2021-02-15,2026-07-30,13,6,"Price sensitive, competitor active",11,12
+210,Sangha Textiles Enterprises,Textiles,Kolkata,West Bengal,22.715051,88.46596,Silver,18246.92,23.97,2804,8,Active,2021-06-07,2026-07-31,12,1,"Stable relationship, low-touch",3,4
+211,Shenoy Logistics Ltd,Logistics,Chennai,Tamil Nadu,13.258895,80.297497,Silver,54371.92,27.36,12,1,Active,2021-09-14,2026-08-16,17,16,"Stable relationship, low-touch",1,2
+212,Lad Textiles Solutions,Textiles,Bangalore,Karnataka,12.995248,77.480362,Bronze,11348.02,26.39,18269,1,Active,2022-11-15,2026-07-09,15,5,Expansion opportunity flagged,12,13
+213,Kakar Healthcare Group,Healthcare,Bangalore,Karnataka,12.849639,77.650907,Silver,31032.27,25.3,1303,1,Active,2023-04-27,2026-07-15,16,12,Strong growth trajectory,12,13
+214,Nazareth FMCG Group,FMCG,Kochi,Kerala,10.074934,76.433714,Silver,85026.45,31.58,89,1,Active,2025-02-18,2026-07-18,2,15,Key decision maker responsive,5,6
+215,Raghavan Logistics Corporation,Logistics,Chennai,Tamil Nadu,13.083574,80.354035,Gold,86789.76,29.24,279,4,Active,2022-04-11,2026-06-21,11,14,"Price sensitive, competitor active",1,2
+216,Sama Real Group,Real Estate,Pune,Maharashtra,18.343301,74.016243,Bronze,579.11,17.54,278,1,Active,2022-02-14,2026-08-05,11,11,,15,16
+217,Bumb FMCG & Sons,FMCG,Mumbai,Maharashtra,19.012764,72.781903,Bronze,16840.19,28.66,254,1,Renewal Due,2023-05-31,2026-07-02,1,2,Key decision maker responsive,6,7
+218,Zacharia Real & Sons,Real Estate,Kolkata,West Bengal,22.463914,88.207549,Silver,3711.25,25.84,123,1,Active,2020-12-08,2026-08-15,9,9,Recently escalated support ticket,3,4
+219,Palla Consumer & Sons,Consumer Electronics,Vadodara,Gujarat,22.248024,73.028851,Bronze,28311.39,23.02,540,2,Active,2021-12-15,2026-07-11,6,9,Strong growth trajectory,2,3
+220,Biswas Agriculture Group,Agriculture & Allied,Nagpur,Maharashtra,21.055034,79.159378,Bronze,3872.53,22.24,2202,2,Active,2025-04-02,2026-07-26,11,1,"Price sensitive, competitor active",4,5
+221,Baria Manufacturing Ltd,Manufacturing,Kochi,Kerala,9.832588,76.38153,Gold,10131.96,20.16,1269,1,Active,2025-02-02,2026-07-24,3,15,Expansion opportunity flagged,5,6
+222,Kota Manufacturing & Sons,Manufacturing,Indore,Madhya Pradesh,22.738594,75.75555,Bronze,17727.75,22.93,273,1,Active,2021-10-22,2026-07-28,2,13,"Price sensitive, competitor active",7,8
+223,Bahri Retail Distributors,Retail,Mumbai,Maharashtra,19.214991,73.020148,Gold,19572.81,21.78,81,2,Active,2024-04-21,2026-06-20,5,6,Recently escalated support ticket,6,7
+224,Khare BFSI Corporation,BFSI,Lucknow,Uttar Pradesh,26.695943,81.123529,Gold,51579.3,21.39,35,4,Active,2021-05-17,2026-07-24,2,12,Recently escalated support ticket,8,9
+225,Contractor Consumer Traders,Consumer Electronics,Surat,Gujarat,21.22235,72.659572,Bronze,50548.61,26.68,35,4,At Risk,2023-12-19,2026-06-10,10,8,"Stable relationship, low-touch",13,14
+226,Kamdar Consumer Enterprises,Consumer Electronics,Coimbatore,Tamil Nadu,10.882144,77.128295,Silver,73210.23,32.92,34,1,Active,2023-05-19,2026-04-13,1,13,Recently escalated support ticket,5,6
+227,Kunda Real Solutions,Real Estate,Ahmedabad,Gujarat,22.932889,72.625553,Gold,43761.35,26.61,115,1,Active,2025-03-02,2026-08-06,7,12,Strong growth trajectory,2,3
+228,Ganesh Consumer Industries,Consumer Electronics,Coimbatore,Tamil Nadu,11.034132,76.838673,Silver,46020.37,29.08,14,2,Active,2024-03-19,2026-04-29,12,6,"Price sensitive, competitor active",5,6
+229,Contractor Real Group,Real Estate,Mumbai,Maharashtra,19.252923,72.959362,Silver,71988.85,24.14,4518,8,Active,2025-03-25,2026-08-13,7,15,Key decision maker responsive,6,7
+230,Gade Education Corporation,Education,Lucknow,Uttar Pradesh,26.783171,81.00562,Gold,69499.26,13.32,2553,4,Active,2026-05-03,2026-08-02,14,6,Key decision maker responsive,8,9
+231,Chokshi Manufacturing Distributors,Manufacturing,Chennai,Tamil Nadu,13.224686,80.387198,Silver,28591.35,29.25,31,1,Active,2024-01-20,2026-08-11,15,6,"Stable relationship, low-touch",1,2
+232,Muni Pharmaceuticals Ltd,Pharmaceuticals,Surat,Gujarat,21.348605,72.860877,Silver,36850.83,16.9,3056,1,Active,2024-01-14,2026-08-06,7,4,"Stable relationship, low-touch",13,14
+233,Prashad Real Distributors,Real Estate,Coimbatore,Tamil Nadu,11.09969,76.998702,Gold,253969.04,24.34,1157,2,Active,2022-12-23,2026-07-15,16,7,,5,6
+234,Issac BFSI Ltd,BFSI,Nagpur,Maharashtra,21.161764,78.992347,Bronze,20124.55,21.48,42,8,Active,2021-01-29,2026-08-13,15,8,Key decision maker responsive,4,5
+235,Kibe BFSI Solutions,BFSI,Hyderabad,Telangana,17.372825,78.375077,Silver,64952.91,24.98,138,1,New,2021-03-26,2026-07-06,17,7,"Stable relationship, low-touch",9,10
+236,Mitra Real Corporation,Real Estate,Jaipur,Rajasthan,26.865609,75.80547,Silver,6865.89,25.68,213,1,Active,2025-08-29,2026-08-14,14,14,,14,15
+237,Dara FMCG Solutions,FMCG,Chandigarh,Punjab,30.594753,76.917378,Silver,22806.74,31.88,266,1,Active,2025-05-04,2026-08-11,7,16,Recently escalated support ticket,0,1
+238,Barman Agriculture & Sons,Agriculture & Allied,Bangalore,Karnataka,13.104141,77.52165,Silver,43608.14,23.56,11,2,Active,2022-09-07,2026-06-07,18,4,Key decision maker responsive,12,13
+239,Sangha Real Enterprises,Real Estate,Indore,Madhya Pradesh,22.59301,75.739651,Gold,240241.45,22.76,225,1,Active,2024-07-17,2026-07-06,4,2,Expansion opportunity flagged,7,8
+240,Biswas BFSI Corporation,BFSI,Hyderabad,Telangana,17.449257,78.423016,Silver,105074.8,20.49,144,4,New,2023-08-16,2026-08-18,9,6,Key decision maker responsive,9,10
+241,Om Healthcare Group,Healthcare,Delhi,Delhi,28.728181,77.049055,Platinum,117691.59,21.59,4975,2,Active,2020-09-14,2026-06-08,2,12,,10,11
+242,Salvi Automotive Corporation,Automotive,Ahmedabad,Gujarat,23.124886,72.606883,Silver,59732.6,20.69,36,4,Active,2025-06-30,2026-08-08,7,10,Key decision maker responsive,2,3
+243,Cherian Real Enterprises,Real Estate,Nagpur,Maharashtra,21.017266,79.175426,Platinum,164564.72,17.63,24,1,Active,2023-03-12,2026-07-17,3,16,"Price sensitive, competitor active",4,5
+244,Pathak Automotive Solutions,Automotive,Indore,Madhya Pradesh,22.885125,75.69523,Bronze,21014.89,27.61,20,1,Active,2024-05-22,2026-08-13,14,16,Strong growth trajectory,7,8
+245,Sharaf Manufacturing Distributors,Manufacturing,Mumbai,Maharashtra,19.02493,73.053922,Gold,140448.08,18.91,10560,1,Active,2024-10-24,2026-06-15,9,8,Recently escalated support ticket,6,7
+246,Saran FMCG Ltd,FMCG,Delhi,Delhi,28.532099,77.278374,Silver,18880.24,28.26,197,4,Renewal Due,2021-09-02,2026-07-15,18,15,,10,11
+247,Vig Automotive Enterprises,Automotive,Nagpur,Maharashtra,21.123139,79.134188,Bronze,28524.86,23.07,4958,8,Active,2026-05-05,2026-06-08,18,12,Strong growth trajectory,4,5
+248,Madan Real Pvt Ltd,Real Estate,Delhi,Delhi,28.82384,77.212,Bronze,25022.75,27.37,4379,2,Active,2024-04-09,2026-08-12,8,5,,10,11
+249,Yohannan Automotive Corporation,Automotive,Delhi,Delhi,28.651676,77.031519,Silver,35293.5,26.93,43,1,Active,2025-03-19,2026-06-01,10,7,Strong growth trajectory,10,11
+250,Shroff Manufacturing Distributors,Manufacturing,Vadodara,Gujarat,22.378962,73.120202,Bronze,32092.44,30.54,41,4,Active,2023-03-17,2026-08-02,9,6,Awaiting renewal decision,2,3
+251,Loyal Healthcare Traders,Healthcare,Bangalore,Karnataka,12.824471,77.529328,Gold,43213.88,25.66,286,2,Active,2022-07-15,2026-07-20,11,2,Awaiting renewal decision,12,13
+252,Korpal Logistics Solutions,Logistics,Gurgaon,Haryana,28.505209,77.137622,Bronze,6626.68,22.99,22,2,Active,2025-07-18,2026-08-16,9,16,"Price sensitive, competitor active",10,11
+253,Chadha Healthcare Traders,Healthcare,Ahmedabad,Gujarat,23.120662,72.648764,Silver,94042.29,31.34,3632,4,Renewal Due,2022-04-12,2026-04-21,10,13,Strong growth trajectory,2,3
+254,Seshadri Education Distributors,Education,Kolkata,West Bengal,22.709311,88.20162,Gold,12816.47,18.79,2081,2,At Risk,2022-01-26,2026-08-16,14,10,Strong growth trajectory,3,4
+255,Shetty Real Industries,Real Estate,Bhopal,Madhya Pradesh,23.198181,77.252208,Bronze,64031.72,21.73,39,1,Active,2024-01-01,2026-08-05,15,14,Strong growth trajectory,11,12
+256,Raghavan Automotive Enterprises,Automotive,Kolkata,West Bengal,22.525884,88.45436,Bronze,5090.07,16.74,228,1,At Risk,2022-08-14,2026-05-18,13,13,Awaiting renewal decision,3,4
+257,Talwar Textiles Industries,Textiles,Ahmedabad,Gujarat,23.117774,72.44421,Bronze,7626.58,27.01,3853,1,Active,2025-08-30,2026-07-24,16,5,Strong growth trajectory,2,3
+258,Gopal Retail Solutions,Retail,Hyderabad,Telangana,17.475657,78.599001,Bronze,26691.11,21.46,678,1,Active,2023-07-07,2026-06-24,16,6,Key decision maker responsive,9,10
+259,Pant Pharmaceuticals Industries,Pharmaceuticals,Kolkata,West Bengal,22.687999,88.427492,Silver,7690.55,24.92,671,1,At Risk,2025-05-08,2026-06-30,17,12,Strong growth trajectory,3,4
+260,Oak IT Industries,IT Services,Bhopal,Madhya Pradesh,23.2267,77.551697,Silver,18873.19,20.37,28,1,Active,2022-04-14,2026-07-15,1,2,Expansion opportunity flagged,11,12
+261,Majumdar Healthcare Solutions,Healthcare,Lucknow,Uttar Pradesh,26.856623,80.827975,Silver,23581.25,23.61,255,2,Active,2023-12-02,2026-06-11,3,5,Awaiting renewal decision,8,9
+262,Varughese Automotive Industries,Automotive,Kochi,Kerala,9.80065,76.186973,Bronze,44044.52,28.43,1851,1,Active,2026-03-28,2026-07-26,2,9,"Stable relationship, low-touch",5,6
+263,Chada Education Pvt Ltd,Education,Gurgaon,Haryana,28.339913,76.889931,Bronze,18441.48,26.64,2006,2,Renewal Due,2022-01-21,2026-08-14,4,12,,10,11
+264,Ray Textiles Traders,Textiles,Surat,Gujarat,21.073949,72.921194,Silver,37618.09,21.68,258,1,At Risk,2023-07-09,2026-07-23,3,7,"Stable relationship, low-touch",13,14
+265,Khosla BFSI Pvt Ltd,BFSI,Ahmedabad,Gujarat,23.044975,72.492,Bronze,39370.48,23.9,224,1,At Risk,2024-09-18,2026-08-01,6,8,Expansion opportunity flagged,2,3
+266,Swaminathan Automotive Enterprises,Automotive,Kochi,Kerala,9.800528,76.28083,Silver,19187.21,15.74,45,8,Active,2023-04-13,2026-08-04,17,6,Expansion opportunity flagged,5,6
+267,Badal Textiles Corporation,Textiles,Nagpur,Maharashtra,21.247738,78.952299,Gold,103387.92,24.91,1851,4,Active,2021-03-07,2026-07-18,1,4,,4,5
+268,Kant Automotive & Sons,Automotive,Jaipur,Rajasthan,26.737577,75.896373,Gold,36734.64,19.07,145,1,Active,2023-01-08,2026-07-19,6,6,Strong growth trajectory,14,15
+269,Kohli BFSI Solutions,BFSI,Vadodara,Gujarat,22.366011,73.04376,Bronze,12302.98,20.74,93,4,Renewal Due,2022-06-10,2026-05-25,5,13,"Stable relationship, low-touch",2,3
+270,Pillay Education Ltd,Education,Delhi,Delhi,28.707031,77.145787,Bronze,49600.28,31.0,2379,4,Active,2023-06-06,2026-08-01,14,4,Recently escalated support ticket,10,11
+271,Wali Education Group,Education,Hyderabad,Telangana,17.4279,78.603631,Silver,28809.09,18.42,16,2,At Risk,2022-08-30,2026-06-24,14,11,Strong growth trajectory,9,10
+272,Narayanan Real Distributors,Real Estate,Gurgaon,Haryana,28.415661,77.032826,Silver,30466.76,23.98,90,1,Active,2022-09-17,2026-05-03,2,16,"Stable relationship, low-touch",10,11
+273,Setty Healthcare Traders,Healthcare,Kolkata,West Bengal,22.516022,88.224036,Bronze,15593.43,17.16,21,2,Active,2022-03-26,2026-05-12,4,2,"Stable relationship, low-touch",3,4
+274,Krishnamurthy Consumer & Sons,Consumer Electronics,Nagpur,Maharashtra,21.282922,78.926058,Bronze,19768.71,20.31,2016,2,New,2021-12-29,2026-07-13,1,12,Strong growth trajectory,4,5
+275,Hans FMCG Traders,FMCG,Noida,Uttar Pradesh,28.51163,77.51645,Bronze,22608.65,26.33,98,2,Active,2022-06-30,2026-07-07,16,7,Strong growth trajectory,10,11
+276,Wason Pharmaceuticals Ltd,Pharmaceuticals,Jaipur,Rajasthan,26.773024,75.822016,Platinum,67290.49,24.99,6,4,Active,2026-04-03,2026-06-25,2,12,Key decision maker responsive,14,15
+277,Goyal Logistics Corporation,Logistics,Surat,Gujarat,20.99054,72.665235,Gold,138999.74,29.17,232,4,Active,2021-10-05,2026-08-03,12,13,"Stable relationship, low-touch",13,14
+278,Sule Agriculture Group,Agriculture & Allied,Chandigarh,Punjab,30.876363,76.642377,Bronze,4322.34,27.09,1115,4,Active,2022-04-07,2026-07-25,5,7,Strong growth trajectory,0,1
+279,Vohra Pharmaceuticals Ltd,Pharmaceuticals,Kolkata,West Bengal,22.621316,88.254635,Platinum,206406.68,20.52,3897,4,New,2024-02-28,2026-07-17,14,2,Key decision maker responsive,3,4
+280,Chaudhry FMCG Pvt Ltd,FMCG,Kochi,Kerala,9.794869,76.196299,Silver,15010.94,24.7,2544,8,At Risk,2025-07-22,2026-07-10,8,13,Recently escalated support ticket,5,6
+281,Minhas Consumer & Sons,Consumer Electronics,Lucknow,Uttar Pradesh,26.843023,80.956516,Bronze,12635.15,26.05,18,1,Active,2021-12-22,2026-05-11,7,9,Expansion opportunity flagged,8,9
+282,Gola IT Ltd,IT Services,Bangalore,Karnataka,13.09271,77.725096,Bronze,20594.71,22.8,14,1,Active,2022-06-02,2026-07-21,18,8,Strong growth trajectory,12,13
+283,Walla Consumer Ltd,Consumer Electronics,Vadodara,Gujarat,22.42869,73.087535,Silver,17677.6,24.4,2923,2,At Risk,2021-05-18,2026-08-06,1,5,Key decision maker responsive,2,3
+284,Bath Healthcare Traders,Healthcare,Noida,Uttar Pradesh,28.665388,77.335631,Silver,32399.59,26.35,6,2,Renewal Due,2026-05-24,2026-08-04,18,5,Expansion opportunity flagged,10,11
+285,Master Manufacturing Distributors,Manufacturing,Surat,Gujarat,21.104694,72.983971,Silver,46669.58,28.42,2963,1,At Risk,2024-10-03,2026-05-05,12,12,"Stable relationship, low-touch",13,14
+286,Date Manufacturing Corporation,Manufacturing,Pune,Maharashtra,18.557557,73.705397,Bronze,8546.57,23.12,36,2,New,2024-05-27,2026-07-07,14,2,Awaiting renewal decision,15,16
+287,Swaminathan Retail & Sons,Retail,Hyderabad,Telangana,17.478744,78.550203,Silver,63299.4,21.95,1308,4,Active,2021-03-27,2026-04-05,4,8,"Stable relationship, low-touch",9,10
+288,Arora Manufacturing Pvt Ltd,Manufacturing,Ahmedabad,Gujarat,22.854895,72.551897,Gold,130862.0,27.53,275,4,New,2024-01-10,2026-06-30,14,11,,2,3
+289,Singh Logistics Traders,Logistics,Mumbai,Maharashtra,19.122261,72.775156,Bronze,10857.01,18.47,1313,2,Renewal Due,2023-06-18,2026-03-03,12,2,Strong growth trajectory,6,7
+290,Oak Consumer Enterprises,Consumer Electronics,Noida,Uttar Pradesh,28.586037,77.517182,Silver,13033.33,26.55,227,8,Active,2021-09-20,2026-08-04,1,7,Recently escalated support ticket,10,11
+291,Behl FMCG Ltd,FMCG,Kochi,Kerala,9.895194,76.107961,Silver,62158.26,19.37,2729,2,At Risk,2022-02-14,2026-08-03,11,2,Awaiting renewal decision,5,6
+292,Sridhar Real Group,Real Estate,Kochi,Kerala,10.009414,76.296845,Bronze,17039.43,16.07,2147,4,Active,2021-04-21,2026-08-12,15,7,,5,6
+293,Bhattacharyya Manufacturing Enterprises,Manufacturing,Pune,Maharashtra,18.485011,73.85769,Silver,32165.39,23.7,49,1,New,2022-12-31,2026-08-01,10,16,"Stable relationship, low-touch",15,16
+294,Borah BFSI Solutions,BFSI,Chandigarh,Punjab,30.572193,76.761485,Silver,46382.68,32.82,18,1,Active,2024-01-16,2026-08-10,8,6,"Stable relationship, low-touch",0,1
+295,Bera Education Traders,Education,Coimbatore,Tamil Nadu,11.118861,76.779585,Bronze,45663.56,15.61,4325,2,New,2021-07-11,2026-03-25,6,6,Awaiting renewal decision,5,6
+296,Modi IT Distributors,IT Services,Pune,Maharashtra,18.391813,73.885439,Gold,80063.12,23.82,4376,1,Active,2021-02-18,2026-05-20,16,7,Expansion opportunity flagged,15,16
+297,Kothari Real Industries,Real Estate,Chandigarh,Punjab,30.678289,76.885306,Bronze,32556.09,31.98,4678,2,Renewal Due,2021-04-30,2026-06-18,5,7,Awaiting renewal decision,0,1
+298,Saha Real Group,Real Estate,Hyderabad,Telangana,17.396996,78.452732,Bronze,20078.07,28.55,63,1,Renewal Due,2024-03-20,2026-08-13,11,3,Key decision maker responsive,9,10
+299,Kara Agriculture Traders,Agriculture & Allied,Delhi,Delhi,28.649005,77.077951,Silver,99602.62,26.99,1845,1,Active,2025-03-21,2026-08-10,18,16,,10,11
+300,Rai Healthcare Traders,Healthcare,Bhopal,Madhya Pradesh,23.315465,77.546707,Silver,20337.39,29.55,1578,8,Active,2023-04-18,2026-07-31,4,7,,11,12
+301,Savant Automotive Group,Automotive,Lucknow,Uttar Pradesh,26.724528,80.828489,Gold,98567.83,24.29,227,4,Active,2022-05-22,2026-06-12,15,14,Recently escalated support ticket,8,9
+302,Sanghvi FMCG Corporation,FMCG,Kochi,Kerala,9.838176,76.332562,Silver,40201.98,24.09,93,4,Active,2022-06-08,2026-08-03,3,6,Recently escalated support ticket,5,6
+303,Bhasin Pharmaceuticals Corporation,Pharmaceuticals,Coimbatore,Tamil Nadu,10.86296,76.847474,Gold,32173.38,28.42,13,2,New,2024-03-27,2026-04-02,3,4,"Price sensitive, competitor active",5,6
+304,Chaudhary Textiles Distributors,Textiles,Chennai,Tamil Nadu,13.160678,80.219818,Bronze,21697.96,24.4,44,4,Active,2026-03-27,2026-07-27,11,11,Strong growth trajectory,1,2
+305,Johal Agriculture Ltd,Agriculture & Allied,Nagpur,Maharashtra,21.015139,79.218596,Bronze,42101.26,35.16,472,2,Active,2024-04-30,2026-07-12,7,5,"Stable relationship, low-touch",4,5
+306,Lalla Consumer Corporation,Consumer Electronics,Ahmedabad,Gujarat,23.099705,72.551466,Gold,52157.79,26.17,43,1,Renewal Due,2024-07-15,2026-08-03,15,12,Key decision maker responsive,2,3
+307,Dugar IT Industries,IT Services,Chennai,Tamil Nadu,13.110547,80.323407,Silver,43240.85,23.92,2997,1,Renewal Due,2022-01-18,2026-06-09,1,16,Key decision maker responsive,1,2
+308,Borde Real Distributors,Real Estate,Noida,Uttar Pradesh,28.531375,77.399711,Gold,66954.04,29.4,31,1,Active,2021-07-22,2026-08-13,6,5,,10,11
+309,Rege FMCG Distributors,FMCG,Gurgaon,Haryana,28.628517,77.010013,Bronze,17047.71,24.51,165,1,Active,2023-04-18,2026-07-27,6,14,Key decision maker responsive,10,11
+310,Singhal Pharmaceuticals Enterprises,Pharmaceuticals,Mumbai,Maharashtra,19.191862,72.930372,Silver,70340.93,23.03,6,2,Active,2022-05-09,2026-07-25,6,13,,6,7
+311,Kata Pharmaceuticals Solutions,Pharmaceuticals,Bhopal,Madhya Pradesh,23.192095,77.421715,Bronze,29861.1,27.46,4666,1,Active,2022-05-02,2026-08-13,15,15,,11,12
+312,Mandal IT Solutions,IT Services,Surat,Gujarat,21.155549,72.678809,Silver,16171.78,24.31,166,1,New,2024-10-15,2026-06-03,8,10,Recently escalated support ticket,13,14
+313,Setty Education Ltd,Education,Bhopal,Madhya Pradesh,23.203162,77.429331,Bronze,31172.76,26.2,11,1,Active,2021-01-18,2026-07-12,14,5,Expansion opportunity flagged,11,12
+314,Kaur Real Ltd,Real Estate,Kolkata,West Bengal,22.494861,88.542019,Silver,64960.17,23.95,46,1,Active,2026-02-04,2026-06-30,1,7,Recently escalated support ticket,3,4
+315,Hora IT Ltd,IT Services,Vadodara,Gujarat,22.250788,73.119485,Silver,64997.82,29.86,41,1,Active,2023-02-22,2026-08-18,13,14,"Price sensitive, competitor active",2,3
+316,Kar IT Ltd,IT Services,Noida,Uttar Pradesh,28.611899,77.274321,Silver,63298.35,22.84,4365,4,Active,2024-06-17,2026-05-02,5,3,"Price sensitive, competitor active",10,11
+317,Lata BFSI Industries,BFSI,Jaipur,Rajasthan,26.83761,75.713434,Silver,50324.21,24.74,225,4,Active,2025-07-09,2026-07-17,3,16,Strong growth trajectory,14,15
+318,Bora BFSI Enterprises,BFSI,Mumbai,Maharashtra,18.947792,72.735378,Bronze,7556.08,24.24,229,2,Renewal Due,2020-12-24,2026-07-16,4,16,Key decision maker responsive,6,7
+319,Mohanty Manufacturing Pvt Ltd,Manufacturing,Nagpur,Maharashtra,21.061596,78.922242,Bronze,24154.96,28.53,235,1,At Risk,2024-02-24,2026-08-14,5,2,Expansion opportunity flagged,4,5
+320,Mani Agriculture Enterprises,Agriculture & Allied,Lucknow,Uttar Pradesh,26.842826,80.84459,Silver,87107.13,29.23,46,2,New,2023-03-25,2026-08-05,18,14,Expansion opportunity flagged,8,9
