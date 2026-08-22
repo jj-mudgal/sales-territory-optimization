@@ -1,0 +1,5 @@
+metric,before,after,pct_change
+Workload Variance,5305.53,2973.04,-43.96
+Potential Variance,65164229104.71,9814000488.78,-84.94
+Workload Spread (max-min),243.45,127.93,-47.45
+Accounts Reassigned,,295.0,
