@@ -1,10 +1,14 @@
+-- ============================================================
 -- account_aggregation.sql
--- Rolls up potential and workload at the rep and territory level.
--- Uses CTEs + window functions to also rank accounts within each rep's book.
+-- ------------------------------------------------------------
+-- Purpose : Roll up potential and workload at the rep level, rank
+--           accounts within each rep's book, and flag reps whose
+--           workload has drifted outside their stated capacity.
+-- Inputs  : accounts, reps
+-- Notes   : NULLIF guards against divide-by-zero when a rep has
+--           zero accounts assigned (avg_* would otherwise error).
+-- ============================================================
 
--- ============================================================
--- Rep-level rollup: total potential, total workload, account count
--- ============================================================
 WITH rep_rollup AS (
     SELECT
         a.current_rep_id                          AS rep_id,
@@ -18,9 +22,6 @@ WITH rep_rollup AS (
     GROUP BY a.current_rep_id
 ),
 
--- ============================================================
--- Rank each account within its rep's book by potential (highest first)
--- ============================================================
 ranked_accounts AS (
     SELECT
         a.account_id,
@@ -32,6 +33,8 @@ ranked_accounts AS (
             PARTITION BY a.current_rep_id
             ORDER BY a.potential_score_inr DESC
         ) AS potential_rank_in_rep,
+        -- running total lets us see, within a rep's book sorted by
+        -- potential, exactly which account tips them over capacity
         SUM(a.workload_weight) OVER (
             PARTITION BY a.current_rep_id
             ORDER BY a.potential_score_inr DESC
@@ -40,9 +43,6 @@ ranked_accounts AS (
     FROM accounts a
 )
 
--- ============================================================
--- Final output: rep rollup joined with capacity, flags overloaded reps
--- ============================================================
 SELECT
     r.rep_id,
     r.rep_name,
@@ -54,6 +54,9 @@ SELECT
     rr.avg_potential_per_account,
     rr.avg_workload_per_account,
     ROUND(rr.total_workload - r.max_workload, 2)  AS workload_over_capacity,
+    -- thresholds: >100% capacity = overloaded, <60% = underutilized.
+    -- the 60% cutoff is a starting heuristic, not a hard business rule —
+    -- revisit once real workload data is available.
     CASE
         WHEN rr.total_workload > r.max_workload THEN 'Overloaded'
         WHEN rr.total_workload < r.max_workload * 0.6 THEN 'Underutilized'

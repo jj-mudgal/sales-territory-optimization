@@ -1,3 +1,11 @@
+-- ============================================================
+-- schema.sql
+-- ------------------------------------------------------------
+-- Purpose : Core relational schema for the territory optimization
+--           pipeline -- reps, territories, accounts, and a log table
+--           that records every reassignment for auditability.
+-- Target  : PostgreSQL (adjust SERIAL/NUMERIC types for other engines)
+-- ============================================================
 -- schema.sql
 -- Core tables for Sales Territory Optimization
 -- Designed for PostgreSQL (adjust types slightly if using SQL Server / MySQL)

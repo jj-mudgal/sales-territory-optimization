@@ -1,3 +1,12 @@
+-- ============================================================
+-- update_territory_assignments.sql
+-- ------------------------------------------------------------
+-- Purpose : Load the optimizer's output and write it back into
+--           the live accounts table, logging every change so the
+--           reassignment is auditable after the fact.
+-- Inputs  : outputs/optimized_assignments.csv (from src/optimize.py)
+-- Run     : AFTER src/optimize.py has produced that CSV.
+-- ============================================================
 -- update_territory_assignments.sql
 -- Loads the optimizer's output (outputs/optimized_assignments.csv) into a
 -- staging table, logs the before/after change per account, then updates

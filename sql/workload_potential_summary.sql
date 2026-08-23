@@ -1,10 +1,15 @@
+-- ============================================================
 -- workload_potential_summary.sql
--- Summarizes workload and potential at the region level (via reps -> region),
--- and separately by account_tier, to spot regional and tier-level imbalance.
+-- ------------------------------------------------------------
+-- Purpose : Three grouped summaries — by region, by account tier,
+--           and by region+contract-status — used to spot regional
+--           imbalance and revenue at risk from lapsing contracts.
+-- Inputs  : accounts, reps
+-- Notes   : Each SELECT below is independent and returns its own
+--           result set; run them separately if your client only
+--           shows the last statement's output.
+-- ============================================================
 
--- ============================================================
--- Summary by region
--- ============================================================
 SELECT
     r.region,
     COUNT(DISTINCT r.rep_id)                     AS rep_count,
@@ -20,15 +25,14 @@ LEFT JOIN accounts a ON a.current_rep_id = r.rep_id
 GROUP BY r.region
 ORDER BY total_potential_inr DESC;
 
--- ============================================================
--- Summary by account tier (Platinum / Gold / Silver / Bronze)
--- ============================================================
 SELECT
     a.account_tier,
     COUNT(a.account_id)                          AS account_count,
     SUM(a.potential_score_inr)                   AS total_potential_inr,
     ROUND(AVG(a.potential_score_inr), 2)         AS avg_potential_per_account,
     SUM(a.workload_weight)                       AS total_workload,
+    -- SUM(...) OVER () with no PARTITION BY treats the whole result
+    -- set as one window, giving each tier its share of the grand total
     ROUND(
         100.0 * SUM(a.potential_score_inr)
         / SUM(SUM(a.potential_score_inr)) OVER (), 2
@@ -37,9 +41,6 @@ FROM accounts a
 GROUP BY a.account_tier
 ORDER BY total_potential_inr DESC;
 
--- ============================================================
--- Summary by region + contract status (flags at-risk revenue by region)
--- ============================================================
 SELECT
     r.region,
     a.contract_status,
