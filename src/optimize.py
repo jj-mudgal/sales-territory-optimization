@@ -4,15 +4,11 @@ optimize.py
 Linear programming model that assigns accounts to reps, balancing
 workload and revenue potential within tunable tolerance bands.
 
-Approach:
-- Binary decision variable x[i, j] = 1 if account i is assigned to rep j
-- Hard constraint: every account assigned to exactly one rep
-- Soft-bounded constraints: each rep's total workload and total potential
-  must fall within (target ± tolerance), where target is the dataset
-  average per rep
-- Objective: minimize total reassignment "distance" (a stand-in cost that
-  penalizes moving accounts far from their current rep) while satisfying
-  the balance constraints
+Refactored into smaller functions so each piece (cost matrix, balance
+bounds, LP construction, solving) can be tested or reused independently
+— e.g. tune_constraints.py reuses assign_territories() directly, and a
+future script could reuse build_cost_matrix() alone for a different
+assignment strategy.
 
 Run directly: python src/optimize.py
 """
@@ -44,7 +40,7 @@ def haversine_km(lat1, lon1, lat2, lon2):
     return R * 2 * np.arcsin(np.sqrt(a))
 
 
-def build_rep_centroids(accounts, reps):
+def build_rep_centroids(accounts: pd.DataFrame, reps: pd.DataFrame) -> pd.DataFrame:
     """Approximate each rep's current 'home base' as the centroid of
     their currently assigned accounts, so we have a location to measure
     reassignment distance against."""
@@ -53,47 +49,43 @@ def build_rep_centroids(accounts, reps):
     return centroids
 
 
-def assign_territories(accounts: pd.DataFrame, reps: pd.DataFrame,
-                        workload_tolerance: float = 0.15,
-                        potential_tolerance: float = 0.20,
-                        time_limit_sec: int = 60):
-    """
-    Solve the balanced assignment problem.
-
-    Parameters
-    ----------
-    workload_tolerance : float
-        Allowed deviation from the average workload-per-rep target, e.g.
-        0.15 means each rep's workload must fall within +/-15% of average.
-    potential_tolerance : float
-        Same idea, applied to revenue potential per rep.
-
-    Returns
-    -------
-    pd.DataFrame with account_id, assigned_rep_id
-    """
-    account_ids = accounts["account_id"].tolist()
-    rep_ids = reps["rep_id"].tolist()
-
-    centroids = build_rep_centroids(accounts, reps)
-
-    # cost[i, j] = distance between account i and rep j's centroid
+def build_cost_matrix(accounts: pd.DataFrame, reps: pd.DataFrame,
+                       centroids: pd.DataFrame) -> dict:
+    """Cost[i, j] = distance between account i and rep j's centroid.
+    Isolated from assign_territories() so it can be reused or swapped
+    for a different distance metric without touching the LP logic."""
     cost = {}
     for _, acc in accounts.iterrows():
-        for rep_id in rep_ids:
+        for rep_id in reps["rep_id"]:
             rep_lat, rep_lon = centroids.loc[rep_id, ["latitude", "longitude"]]
             cost[(acc.account_id, rep_id)] = haversine_km(
                 acc.latitude, acc.longitude, rep_lat, rep_lon
             )
+    return cost
 
-    n_reps = len(rep_ids)
+
+def compute_balance_bounds(accounts: pd.DataFrame, n_reps: int,
+                            workload_tolerance: float, potential_tolerance: float) -> dict:
+    """Derive the (lo, hi) bound each rep's total workload and total
+    potential must fall within, given the dataset average and the
+    requested tolerance band."""
     avg_workload = accounts["workload_weight"].sum() / n_reps
     avg_potential = accounts["potential_score_inr"].sum() / n_reps
 
-    workload_lo = avg_workload * (1 - workload_tolerance)
-    workload_hi = avg_workload * (1 + workload_tolerance)
-    potential_lo = avg_potential * (1 - potential_tolerance)
-    potential_hi = avg_potential * (1 + potential_tolerance)
+    return {
+        "workload_lo": avg_workload * (1 - workload_tolerance),
+        "workload_hi": avg_workload * (1 + workload_tolerance),
+        "potential_lo": avg_potential * (1 - potential_tolerance),
+        "potential_hi": avg_potential * (1 + potential_tolerance),
+    }
+
+
+def build_lp_problem(accounts: pd.DataFrame, reps: pd.DataFrame,
+                      cost: dict, bounds: dict):
+    """Construct the LpProblem, decision variables, and all constraints.
+    Returns (prob, x) so the caller can solve and extract results."""
+    account_ids = accounts["account_id"].tolist()
+    rep_ids = reps["rep_id"].tolist()
 
     prob = pulp.LpProblem("Territory_Balancing", pulp.LpMinimize)
 
@@ -116,11 +108,18 @@ def assign_territories(accounts: pd.DataFrame, reps: pd.DataFrame,
         rep_workload = pulp.lpSum(workload_map[i] * x[(i, j)] for i in account_ids)
         rep_potential = pulp.lpSum(potential_map[i] * x[(i, j)] for i in account_ids)
 
-        prob += rep_workload >= workload_lo
-        prob += rep_workload <= workload_hi
-        prob += rep_potential >= potential_lo
-        prob += rep_potential <= potential_hi
+        prob += rep_workload >= bounds["workload_lo"]
+        prob += rep_workload <= bounds["workload_hi"]
+        prob += rep_potential >= bounds["potential_lo"]
+        prob += rep_potential <= bounds["potential_hi"]
 
+    return prob, x
+
+
+def solve_and_extract(prob, x: dict, account_ids: list, rep_ids: list,
+                       time_limit_sec: int):
+    """Solve the LP and turn the binary decision variables back into a
+    flat (account_id, assigned_rep_id) dataframe."""
     solver = pulp.PULP_CBC_CMD(msg=False, timeLimit=time_limit_sec)
     prob.solve(solver)
 
@@ -135,6 +134,42 @@ def assign_territories(accounts: pd.DataFrame, reps: pd.DataFrame,
                 break
 
     return pd.DataFrame(results), status
+
+
+def assign_territories(accounts: pd.DataFrame, reps: pd.DataFrame,
+                        workload_tolerance: float = 0.15,
+                        potential_tolerance: float = 0.20,
+                        time_limit_sec: int = 60):
+    """
+    Orchestrates the full balanced-assignment pipeline:
+    centroids -> cost matrix -> balance bounds -> LP -> solve -> extract.
+
+    Parameters
+    ----------
+    workload_tolerance : float
+        Allowed deviation from the average workload-per-rep target, e.g.
+        0.15 means each rep's workload must fall within +/-15% of average.
+    potential_tolerance : float
+        Same idea, applied to revenue potential per rep.
+
+    Returns
+    -------
+    (assignment_df, status) : pd.DataFrame with account_id, assigned_rep_id;
+    and the solver's status string ("Optimal", "Not Solved", etc.)
+    """
+    centroids = build_rep_centroids(accounts, reps)
+    cost = build_cost_matrix(accounts, reps, centroids)
+    bounds = compute_balance_bounds(accounts, n_reps=len(reps),
+                                     workload_tolerance=workload_tolerance,
+                                     potential_tolerance=potential_tolerance)
+    prob, x = build_lp_problem(accounts, reps, cost, bounds)
+
+    return solve_and_extract(
+        prob, x,
+        account_ids=accounts["account_id"].tolist(),
+        rep_ids=reps["rep_id"].tolist(),
+        time_limit_sec=time_limit_sec,
+    )
 
 
 def summarize_balance(accounts: pd.DataFrame, assignment: pd.DataFrame, rep_col: str):
