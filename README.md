@@ -84,15 +84,49 @@ sales-territory-optimization/
 ## ✮⋆˙ Results
 
 | Metric | Before Optimization | After Optimization | Improvement |
-|--------|---------------------|---------------------|-------------|
-| Workload Variance | _TBD_ | _TBD_ | _TBD_ |
-| Potential Variance | _TBD_ | _TBD_ | _TBD_ |
-| Avg. Territory Spread (km) | _TBD_ | _TBD_ | _TBD_ |
+|--------|---------------------:|--------------------:|------------:|
+| Workload Variance | 5,305.53 | 2,973.04 | **-43.96%** |
+| Potential Variance | ₹65,164,229,104.71 | ₹9,814,000,488.78 | **-84.94%** |
+| Workload Spread (max-min) | 243.45 | 127.93 | **-47.45%** |
+| Accounts Reassigned | — | 295 | — |
 
-*(Fill in after running the pipeline on your dataset)*
+These values are recorded in `outputs/balance_metrics.csv`.
 
 ---
 
+## ✮⋆˙ SQL Database
+The project uses PostgreSQL as the relational data layer.
+Database Schema
+The SQL schema contains the following core tables:
+reps — sales representative information
+territories — territory definitions
+accounts — customer/account information, workload and revenue potential
+territory_assignments_log — records territory assignment changes
+The SQL files are available in the sql/ directory.
+### Territory Performance View
+A SQL view named territory_performance provides territory-level metrics for reporting and visualization.
+The view contains:
+territory_id
+account_count
+total_workload
+total_potential
+avg_workload
+avg_potential
+The view is designed to provide a clean SQL data source for the Power BI dashboard.
+## ✮⋆˙ Power BI Integration
+The project uses Power BI as the business intelligence layer.
+The dashboard is designed to connect to the PostgreSQL database and use the territory_performance view for territory-level performance analysis.
+Planned dashboard visuals include:
+Total workload by territory
+Total revenue potential by territory
+Account count by territory
+Average workload by territory
+Average revenue potential by territory
+Territory performance table
+KPI cards
+The Power BI report is intended to be saved as:
+dashboard/territory_dashboard.pbix
+Note: Power BI Desktop requires Windows. The PostgreSQL database and Power BI-ready SQL view have been prepared, but the .pbix file cannot be created in the current Mac/Linux Codespaces environment.
 ## ✮⋆˙ Getting Started
 
 ```bash
