@@ -51,3 +51,16 @@ JOIN reps r ON a.current_rep_id = r.rep_id
 WHERE a.contract_status IN ('At Risk', 'Renewal Due')
 GROUP BY r.region, a.contract_status
 ORDER BY potential_at_stake_inr DESC;
+
+-- Power BI territory performance view
+CREATE OR REPLACE VIEW territory_performance AS
+SELECT
+    current_territory_id AS territory_id,
+    COUNT(*) AS account_count,
+    ROUND(SUM(workload_weight)::numeric, 2) AS total_workload,
+    ROUND(SUM(potential_score_inr)::numeric, 2) AS total_potential,
+    ROUND(AVG(workload_weight)::numeric, 2) AS avg_workload,
+    ROUND(AVG(potential_score_inr)::numeric, 2) AS avg_potential
+FROM accounts
+GROUP BY current_territory_id
+ORDER BY current_territory_id;
